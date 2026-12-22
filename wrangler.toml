@@ -1,16 +1,14 @@
-name = "bo2"
-main = "_worker.js"
+name = "bo3"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 keep_vars = true
-
-
-
-
-
 
 [[kv_namespaces]]
 binding = "KV"
 id = "c5ba62d1841d4214b87f417df2ec8c33"
+
+
+
 
 
 
